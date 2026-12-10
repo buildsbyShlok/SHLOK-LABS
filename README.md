@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
 
-First, run the development server:
+# SHLOK LABS
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+<p align="center">
+  <strong>Robotics · Embedded Systems · IoT · AI · Software</strong>
+  <br />
+  Building intelligent systems that connect software with the physical world.
+  <br /><br />
+  <a href="https://shlok-labs.vercel.app/">
+    <strong>🌐 EXPLORE LIVE PORTFOLIO →</strong>
+  </a>
+</p>
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+<p align="center">
+  <a href="https://shlok-labs.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE%20WEBSITE-111111?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/ROBOTICS%20%26%20ENGINEERING-111111?style=for-the-badge" />
+</p>
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## About
 
-## Learn More
+**Shlok Labs** is my personal engineering portfolio, showcasing projects and experiments across hardware and software.
 
-To learn more about Next.js, take a look at the following resources:
+My work explores the intersection of the physical and digital worlds — from robotics, embedded systems, and IoT to artificial intelligence, computer vision, and full-stack development.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The portfolio presents selected projects through dedicated case studies, featuring their concepts, architecture, implementation, hardware, software, and visual documentation.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Featured Projects
 
-## Deploy on Vercel
+| Project | Domain |
+|---|---|
+| **Autonomous Indoor Delivery Robot** | Robotics · SLAM · Computer Vision |
+| **Third Eye for Blind** | AI · Assistive Technology · Embedded |
+| **EcoBin Smart Waste** | IoT · Embedded · AI |
+| **SmartFarm / Agri Bot** | IoT · Embedded Systems |
+| **Precision Line Following Robot** | Robotics · Embedded C/C++ |
+| **AVARA** | Full Stack Development |
+| **ISA JSSATEN Platform** | Web Development |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Design & Experience
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Minimal dark interface with an architectural grid system.
+- Interactive 3D hardware-inspired homepage animation.
+- Scroll-responsive 3D depth and parallax effects.
+- Dedicated interactive 3D robotics case study.
+- Individual project pages with detailed engineering breakdowns.
+- Interactive navigation, command palette, and sound effects.
+- Smooth animations and responsive layouts.
+
+## Technology Stack
+
+**Frontend:** React · TypeScript · Vite · Tailwind CSS
+
+**Animation & 3D:** Framer Motion · Three.js
+
+**Routing:** React Router
+
+**Deployment:** Vercel
+
+---
+
+<p align="center">
+  <strong>Built with curiosity, creativity, and an engineering mindset.</strong>
+  <br />
+  <sub>
+  Designed & Crafted by Shlok with ❤️
+</sub>
+</p>
