@@ -14,7 +14,7 @@ export function Footer() {
             SHLOK RAJPUT
           </h2>
           <p className="text-sm max-w-xs text-center md:text-left text-[var(--fg-muted)]">
-            Building software, systems & things that move.
+            Building robots, embedded systems & industrial controls.
           </p>
         </div>
 

@@ -9,51 +9,45 @@ export interface Achievement {
 
 export const achievements: Achievement[] = [
   {
-    id: "robotex",
-    title: "Winner",
-    event: "Robotex India",
-    year: "2024",
-    description:
-      "Won the Robot Making category at Robotex India, competing against teams in a national robotics competition.",
+    id: "wrc",
+    title: "Global Top 5",
+    event: "World Robotics Championship",
+    year: "2025",
+    description: "Led development of an autonomous line-following robot, including sensor calibration and motion control.",
   },
   {
-    id: "wrc",
-    title: "Top 5",
-    event: "World Robotics Championship",
-    year: "2024",
-    description:
-      "Secured a Top 5 position at the World Robotics Championship through competitive line-following robotics.",
+    id: "ieee",
+    title: "2nd Position",
+    event: "IEEE Hardware Innovation Challenge",
+    year: "",
+    description: "Built a microcontroller-based prototype for energy-efficient power management.",
   },
   {
     id: "iag",
-    title: "12th Nationwide",
+    title: "National Rank 12",
     event: "India Automation Games",
     year: "2025",
-    description:
-      "Secured 12th position nationwide at the India Automation Games, competing against teams from across the country.",
+    description: "Competed in PLC programming, 6-DOF robotics, hydraulics and industrial automation.",
   },
   {
     id: "eyantra",
-    title: "Finalist",
+    title: "Semifinalist",
     event: "e-Yantra Innovation Challenge · IIT Bombay",
-    year: "2025",
-    description:
-      "Reached the final stage of the e-Yantra Innovation Challenge by IIT Bombay with an assistive robotics and embedded systems project.",
+    year: "2024–25",
+    description: "Developed Third Eye, an AI-powered tactile Braille device.",
+  },
+  {
+    id: "saeindia",
+    title: "Final Evaluation Qualifier",
+    event: "SAEINDIA Student EV Design Challenge",
+    year: "",
+    description: "Contributed to battery management, motor controller integration and electrical testing.",
   },
   {
     id: "sih",
-    title: "Semi-Finalist",
+    title: "Hardware Category",
     event: "Smart India Hackathon",
     year: "2025",
-    description:
-      "Reached the semi-final stage of Smart India Hackathon with an IoT-based waste segregation and monitoring solution.",
+    description: "Developed an IoT waste monitoring system with a six-member team.",
   },
-  {
-  id: "robotics-challenge",
-  title: "Top 30",
-  event: "National Robotics Challenge",
-  year: "2025",
-  description:
-    "Ranked among the Top 30 teams in a national robotics challenge, competing through practical robot design, programming, and problem-solving.",
-},
 ];

@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Project, ProjectMedia } from '@/data/projects';
 import { soundManager } from '@/lib/sound';
 import { Box, Maximize2 } from 'lucide-react';
+import { ProjectSignalDiagram } from './ProjectSignalDiagram';
 import { ImageLightbox } from '@/components/projects/ImageLightbox';
 
 interface Stage {
@@ -27,7 +28,7 @@ const ROBOT_STAGES: Stage[] = [
     metrics: [
       { label: 'DRIVE TYPE', value: '4-Wheel Diff' },
       { label: 'PAYLOAD', value: '15.0 kg' },
-      { label: 'MAX SPEED', value: '1.8 m/s' },
+      { label: 'COMPUTE', value: 'Pi 4' },
       { label: 'CHASSIS', value: 'AL-6061 CNC' },
     ],
   },
@@ -87,13 +88,13 @@ const ROBOT_STAGES: Stage[] = [
     id: 'synthesis',
     step: '06 / 06',
     title: 'SYSTEM SYNTHESIS',
-    sub: 'Hardware-to-Cloud Integration',
-    desc: 'Complete autonomous navigation stack operating in closed loop with telemetry dispatch and safety override.',
+    sub: 'MATLAB Navigation Simulation',
+    desc: 'Navigation results from the MATLAB simulation on a 40 × 40 occupancy grid.',
     metrics: [
-      { label: 'ROS 2 NODES', value: '14 Active' },
-      { label: 'RELIABILITY', value: '99.4%' },
-      { label: 'UPTIME', value: 'Continuous' },
-      { label: 'SAFETY CUTOFF', value: '< 10 ms' },
+      { label: 'PATH', value: '10.30 m' },
+      { label: 'GOAL TIME', value: '49.52 s' },
+      { label: 'POSE ERROR', value: '4.8 cm' },
+      { label: 'CLEARANCE', value: '19.7 cm' },
     ],
   },
 ];
@@ -105,6 +106,7 @@ export function ProjectHeroVisual({ project }: { project: Project }) {
     return <RobotInteractiveHero />;
   }
 
+  if (project.id === "industrial-machine-monitoring") return <ProjectSignalDiagram monitoring />;
   return <GenericProjectHero project={project} />;
 }
 

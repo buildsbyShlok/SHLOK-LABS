@@ -101,7 +101,7 @@ export function ProjectDetailView({ project }: ProjectDetailViewProps) {
                 ))
               ) : (
                 <span className="text-zinc-500 uppercase tracking-wider">
-                  SOURCE REPOSITORY &amp; DEPLOYMENT AVAILABLE ON REQUEST
+                  {project.role}
                 </span>
               )}
             </div>

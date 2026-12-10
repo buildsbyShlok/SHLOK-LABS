@@ -72,13 +72,13 @@ export const projects: Project[] = [
     year: "2026",
     role: "Lead Robotics & Embedded Systems Engineer",
     description:
-      "Autonomous mobile robot platform engineered with 360° laser LiDAR scanning, stereo depth perception, Cartographer SLAM, and dynamic obstacle avoidance for complex indoor facilities.",
+      "LiDAR-based SLAM for indoor delivery, with A* route planning and MATLAB models for static and moving obstacles.",
     overview:
-      "A fully integrated autonomous mobile robot (AMR) designed for point-to-point payload delivery in dynamic indoor environments. The system fuses raw range data from a 360-degree LiDAR and RGB-D depth camera to construct 2D/3D probabilistic occupancy maps in real-time, localize its pose with sub-centimeter accuracy, and plan collision-free trajectories around static and dynamic obstacles.",
+      "Designed an autonomous mobile robot with ROS 2, Raspberry Pi 4 and RPLiDAR A1. Four MATLAB models cover A* planning, autonomous navigation, static obstacles and moving obstacles.",
     problem:
       "Modern indoor logistics and hospital facilities suffer from labor-intensive manual material transfers and erratic dispatch cycles. Existing commercial mobile robots are prohibitively expensive, closed-source, and fail to handle dynamically moving pedestrians or narrow hallway constraints without extensive infrastructure modification.",
     solution:
-      "Engineered an open, modular differential-drive autonomous platform running ROS 2 on an edge ARM compute module. By coupling high-frequency laser scan matching with local Dynamic Window Approach (DWA) trajectory synthesis, the robot navigates unstructured hallways safely at up to 1.8 m/s.",
+      "Combined LiDAR mapping and localization with path planning and motor control. Tested navigation on a 40 × 40 occupancy grid in MATLAB.",
     architecture:
       "Hierarchical dual-tier compute architecture: Low-level STM32/MCU managing high-frequency PID motor loops, quadrature optical encoders, and hardware emergency safety interrupts, interfaced over high-speed CAN/UART to a primary Raspberry Pi 4 compute core running ROS 2, Cartographer SLAM, and WebSockets telemetry.",
     pipeline: [
@@ -119,7 +119,7 @@ export const projects: Project[] = [
       },
       {
         title: "Adaptive Pose Localization",
-        desc: "Sub-centimeter pose estimation using adaptive Monte Carlo particle filters fused with IMU priors.",
+        desc: "Pose estimation using adaptive Monte Carlo particle filters fused with IMU priors.",
       },
       {
         title: "Live Telemetry & Diagnostics",
@@ -139,16 +139,12 @@ export const projects: Project[] = [
     challenges:
       "Overcoming sensor noise and odometry drift in feature-poor corridors was solved by tuning the Cartographer scan-matching weight matrices and incorporating IMU angular velocity priors.",
     outcome:
-      "Validated across 40+ simulated and physical laboratory trial runs, achieving 99.4% goal reach reliability in dynamic hallway navigation with zero collision incidents.",
-    technologies: ["Raspberry Pi", "Python", "Computer Vision", "SLAM", "ROS 2", "Motor Drivers"],
+      "MATLAB simulation results: a 10.30 m path, 49.52 s to reach the goal, 4.8 cm positioning error and 19.7 cm minimum obstacle clearance.",
+    technologies: ["ROS 2", "Raspberry Pi 4", "RPLiDAR A1", "MATLAB", "Python"],
     status: "building",
     featured: true,
     hasInteractive3D: true,
-    github: "https://github.com/shlokrajput",
-    links: [
-      { label: "Source Code Repository", url: "https://github.com/shlokrajput", type: "github" },
-      { label: "System Architecture Docs", url: "https://github.com/shlokrajput", type: "docs" },
-    ],
+    links: [],
     gallery: [
       { figNum: "FIG. 01", title: "Chassis Mechanical CAD", caption: "SolidWorks mechanical chassis packaging with sensor mast and payload bay", type: "render" },
       { figNum: "FIG. 02", title: "Cartographer Spatial Map", caption: "2D spatial occupancy grid generated during indoor corridor sweep test", type: "map" },
@@ -156,21 +152,46 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "industrial-machine-monitoring",
+    slug: "industrial-machine-monitoring",
+    projectNumber: "02",
+    title: "Industrial Machine Monitoring",
+    subtitle: "Non-invasive current sensing",
+    category: "iot",
+    domain: "Industrial IoT & Automation",
+    year: "Ongoing",
+    role: "Freelance engineer",
+    description: "Using current draw to distinguish running, idle and off states without direct PLC access.",
+    overview: "An ongoing freelance project for three-phase industrial machinery. The initial design targets a BFW vertical machining center.",
+    architecture: "Current transformers sense machine load without tapping the PLC. The ESP32 is intended to classify the readings and pass state changes to an IoT monitoring platform.",
+    pipeline: [
+      { name: "Sense current", desc: "Measure three-phase machine load with current transformers." },
+      { name: "Classify state", desc: "Develop Embedded C++ logic to distinguish RUNNING, IDLE and OFF." },
+      { name: "Track utilization", desc: "Design a state history for utilization tracking and downtime analysis." },
+    ],
+    technologies: ["ESP32", "Embedded C++", "Current Transformers", "IoT"],
+    features: [],
+    status: "building",
+    links: [],
+    featured: true,
+  },
+  {
   id: "third-eye",
   slug: "third-eye-for-blind",
-  projectNumber: "02",
-  title: "Third Eye for Blind",
+  projectNumber: "03",
+  title: "Third Eye — Braille Accessibility Device",
   subtitle: "AI-Assisted Braille & Assistive Technology",
   category: "ai",
   domain: "Assistive Technology · Embedded Systems · AI",
   year: "2025",
+  event: "e-Yantra Innovation Challenge 2024–25 · IIT Bombay · Semifinalist",
   role: "Hardware & Software Developer",
 
   description:
-    "Assistive technology project combining Raspberry Pi, AI-based interaction, and a custom Braille display to help visually impaired users access digital and textual information.",
+    "Conversational answers become tactile Braille through real-time translation and a custom pin display.",
 
   overview:
-    "Third Eye for Blind was developed as part of the e-Yantra Innovation Challenge to explore accessible human-computer interaction for visually impaired users. The system combines a Raspberry Pi, AI chatbot, text processing, and a custom Braille Dot Display to convert digital information into tactile feedback.",
+    "Third Eye was a semifinalist in the 2024–25 e-Yantra Innovation Challenge at IIT Bombay. A custom PCB and 3D-printed assembly drive the tactile display. The system combines a Raspberry Pi, AI chatbot, text processing, and a custom Braille Dot Display to convert digital information into tactile feedback.",
 
   problem:
     "Visually impaired users often face difficulties accessing digital and textual information through conventional interfaces. The project explores a tactile interface that can present information through Braille instead of relying entirely on visual displays.",
@@ -280,7 +301,7 @@ export const projects: Project[] = [
     "Raspberry Pi",
     "Python",
     "AI",
-    "Braille",
+    "3D Printing",
     "PCB Design"
   ],
 
@@ -292,15 +313,7 @@ export const projects: Project[] = [
     "/projects/third-eye/Braille_02.png"
   ],
 
-  github: "https://github.com/shlokrajput",
-
-  links: [
-    {
-      label: "Source Code Repository",
-      url: "https://github.com/shlokrajput",
-      type: "github"
-    }
-  ],
+  links: [],
 
   gallery: [
     {
@@ -319,15 +332,158 @@ export const projects: Project[] = [
     }
   ],
 },
+{
+  id: "gesture-robotic-arm",
+  slug: "gesture-controlled-robotic-arm",
+  projectNumber: "04",
+  title: "Vision-Guided Robotic Arm",
+  subtitle: "Computer Vision · Human-Robot Interaction",
+  category: "robotics",
+  domain: "Computer Vision · Robotics · Embedded Systems · HRI",
+  year: "2025",
+  role: "Robotics & Computer Vision Developer",
+
+  description:
+    "OpenCV and MediaPipe track hand landmarks. A Raspberry Pi maps their coordinates to servo-driven joint movements.",
+
+  overview:
+    "The Vision-Guided Robotic Arm explores natural human-machine interaction by replacing conventional joysticks and buttons with hand gestures. A camera captures the user's hand, MediaPipe tracks its landmarks, and Python maps selected gestures and finger movements to robotic arm joint commands.",
+
+  problem:
+    "Traditional robotic arm interfaces often rely on joysticks, keyboards, or predefined control panels, creating a barrier for intuitive human interaction. A vision-based interface can provide a more natural way to control robotic systems.",
+
+  solution:
+    "Developed a computer-vision control pipeline that detects hand landmarks in real time and converts specific gestures into commands for robotic arm joints. Raspberry Pi handles vision processing while servo motors execute the resulting movements.",
+
+  architecture:
+    "Camera frames are processed using OpenCV and MediaPipe on Raspberry Pi. Hand landmarks are extracted and interpreted into gesture states and joint positions, which are then converted into GPIO or serial control signals for the robotic arm.",
+
+  pipeline: [
+    {
+      name: "Camera Capture",
+      desc: "Camera continuously captures the user's hand movements"
+    },
+    {
+      name: "Hand Tracking",
+      desc: "MediaPipe detects and tracks hand landmarks in real time"
+    },
+    {
+      name: "Gesture Recognition",
+      desc: "Finger positions and hand gestures are interpreted as control commands"
+    },
+    {
+      name: "Motion Mapping",
+      desc: "Detected gestures are mapped to individual robotic arm joints"
+    },
+    {
+      name: "Actuation",
+      desc: "Servo motors execute the generated movement commands"
+    },
+  ],
+
+  hardwareSpecs: [
+    {
+      name: "Processing Unit",
+      spec: "Raspberry Pi"
+    },
+    {
+      name: "Vision Input",
+      spec: "Camera Module / USB Camera"
+    },
+    {
+      name: "Actuation",
+      spec: "Servo Motors"
+    },
+    {
+      name: "Mechanical System",
+      spec: "Multi-Axis Robotic Arm"
+    },
+  ],
+
+  softwareSpecs: [
+    {
+      name: "Vision Processing",
+      spec: "Python + OpenCV"
+    },
+    {
+      name: "Hand Tracking",
+      spec: "MediaPipe"
+    },
+    {
+      name: "Hardware Control",
+      spec: "Raspberry Pi GPIO / Serial Communication"
+    },
+    {
+      name: "Motion Mapping",
+      spec: "Gesture-to-Joint Control Logic"
+    },
+  ],
+
+  hardware: [
+    "Raspberry Pi",
+    "Camera",
+    "Servo Motors",
+    "Robotic Arm"
+  ],
+
+  softwareStack: [
+    "Python",
+    "OpenCV",
+    "MediaPipe",
+    "Raspberry Pi GPIO"
+  ],
+
+  features: [
+    {
+      title: "Real-Time Hand Tracking",
+      desc: "Tracks hand landmarks through a camera feed using MediaPipe for responsive gesture recognition."
+    },
+    {
+      title: "Gesture-to-Motion Mapping",
+      desc: "Converts detected finger and hand movements into commands for individual robotic arm joints."
+    },
+    {
+      title: "Touchless Robotic Control",
+      desc: "Allows the robotic arm to be operated without a physical controller or conventional input device."
+    },
+    {
+      title: "Modular Control Pipeline",
+      desc: "Separates vision processing, gesture interpretation, and hardware actuation for easier development and testing."
+    },
+  ],
+
+  implementation:
+    "Developed the computer-vision pipeline using OpenCV and MediaPipe, implemented gesture interpretation logic, and connected the processed commands to servo-based robotic arm actuation through Raspberry Pi.",
+
+  challenges:
+    "The main challenge was maintaining stable robotic movement despite small variations in hand position and camera input. Gesture thresholds and motion mapping were tuned to make the system more responsive and predictable.",
+
+  outcome:
+    "Developed a functional prototype demonstrating touchless human-robot interaction through real-time hand gesture recognition.",
+
+  technologies: [
+    "Python",
+    "OpenCV",
+    "MediaPipe",
+    "Raspberry Pi",
+    "Servo Motors",
+    "Computer Vision"
+  ],
+
+  status: "completed",
+  featured: false,
+
+  links: [],
+},
  {
   id: "ecobin",
   slug: "ecobin",
-  projectNumber: "03",
+  projectNumber: "05",
   title: "EcoBin Smart Waste",
   subtitle: "IoT-Based Waste Monitoring & AI Classification",
   category: "iot",
   domain: "IoT · AI · Embedded Systems · Real-Time Dashboard",
-  year: "2024",
+  year: "2025",
   role: "IoT & Dashboard Developer",
   event: "Smart India Hackathon",
 
@@ -500,7 +656,7 @@ export const projects: Project[] = [
  {
   id: "smartfarm",
   slug: "smartfarm",
-  projectNumber: "04",
+  projectNumber: "06",
   title: "SmartFarm & Agri Bot",
   subtitle: "IoT-Based Agricultural Monitoring System",
   category: "iot",
@@ -658,7 +814,7 @@ export const projects: Project[] = [
   {
   id: "line-follower",
   slug: "precision-line-follower",
-  projectNumber: "05",
+  projectNumber: "07",
   title: "Line Following Robot",
   subtitle: "PID-Based Autonomous Line Navigation",
   category: "embedded",
@@ -794,153 +950,10 @@ export const projects: Project[] = [
   featured: false,
   links: [],
 },
-{
-  id: "gesture-robotic-arm",
-  slug: "gesture-controlled-robotic-arm",
-  projectNumber: "06",
-  title: "Gesture-Controlled Robotic Arm",
-  subtitle: "Computer Vision · Human-Robot Interaction",
-  category: "robotics",
-  domain: "Computer Vision · Robotics · Embedded Systems · HRI",
-  year: "2025",
-  role: "Robotics & Computer Vision Developer",
-
-  description:
-    "Vision-guided robotic arm controlled through real-time hand gestures, translating human finger and hand movements into physical robotic motion.",
-
-  overview:
-    "The Gesture-Controlled Robotic Arm explores natural human-machine interaction by replacing conventional joysticks and buttons with hand gestures. A camera captures the user's hand, MediaPipe tracks its landmarks, and Python maps selected gestures and finger movements to robotic arm joint commands.",
-
-  problem:
-    "Traditional robotic arm interfaces often rely on joysticks, keyboards, or predefined control panels, creating a barrier for intuitive human interaction. A vision-based interface can provide a more natural way to control robotic systems.",
-
-  solution:
-    "Developed a computer-vision control pipeline that detects hand landmarks in real time and converts specific gestures into commands for robotic arm joints. Raspberry Pi handles vision processing while servo motors execute the resulting movements.",
-
-  architecture:
-    "Camera frames are processed using OpenCV and MediaPipe on Raspberry Pi. Hand landmarks are extracted and interpreted into gesture states and joint positions, which are then converted into GPIO or serial control signals for the robotic arm.",
-
-  pipeline: [
-    {
-      name: "Camera Capture",
-      desc: "Camera continuously captures the user's hand movements"
-    },
-    {
-      name: "Hand Tracking",
-      desc: "MediaPipe detects and tracks hand landmarks in real time"
-    },
-    {
-      name: "Gesture Recognition",
-      desc: "Finger positions and hand gestures are interpreted as control commands"
-    },
-    {
-      name: "Motion Mapping",
-      desc: "Detected gestures are mapped to individual robotic arm joints"
-    },
-    {
-      name: "Actuation",
-      desc: "Servo motors execute the generated movement commands"
-    },
-  ],
-
-  hardwareSpecs: [
-    {
-      name: "Processing Unit",
-      spec: "Raspberry Pi"
-    },
-    {
-      name: "Vision Input",
-      spec: "Camera Module / USB Camera"
-    },
-    {
-      name: "Actuation",
-      spec: "Servo Motors"
-    },
-    {
-      name: "Mechanical System",
-      spec: "Multi-Axis Robotic Arm"
-    },
-  ],
-
-  softwareSpecs: [
-    {
-      name: "Vision Processing",
-      spec: "Python + OpenCV"
-    },
-    {
-      name: "Hand Tracking",
-      spec: "MediaPipe"
-    },
-    {
-      name: "Hardware Control",
-      spec: "Raspberry Pi GPIO / Serial Communication"
-    },
-    {
-      name: "Motion Mapping",
-      spec: "Gesture-to-Joint Control Logic"
-    },
-  ],
-
-  hardware: [
-    "Raspberry Pi",
-    "Camera",
-    "Servo Motors",
-    "Robotic Arm"
-  ],
-
-  softwareStack: [
-    "Python",
-    "OpenCV",
-    "MediaPipe",
-    "Raspberry Pi GPIO"
-  ],
-
-  features: [
-    {
-      title: "Real-Time Hand Tracking",
-      desc: "Tracks hand landmarks through a camera feed using MediaPipe for responsive gesture recognition."
-    },
-    {
-      title: "Gesture-to-Motion Mapping",
-      desc: "Converts detected finger and hand movements into commands for individual robotic arm joints."
-    },
-    {
-      title: "Touchless Robotic Control",
-      desc: "Allows the robotic arm to be operated without a physical controller or conventional input device."
-    },
-    {
-      title: "Modular Control Pipeline",
-      desc: "Separates vision processing, gesture interpretation, and hardware actuation for easier development and testing."
-    },
-  ],
-
-  implementation:
-    "Developed the computer-vision pipeline using OpenCV and MediaPipe, implemented gesture interpretation logic, and connected the processed commands to servo-based robotic arm actuation through Raspberry Pi.",
-
-  challenges:
-    "The main challenge was maintaining stable robotic movement despite small variations in hand position and camera input. Gesture thresholds and motion mapping were tuned to make the system more responsive and predictable.",
-
-  outcome:
-    "Developed a functional prototype demonstrating touchless human-robot interaction through real-time hand gesture recognition.",
-
-  technologies: [
-    "Python",
-    "OpenCV",
-    "MediaPipe",
-    "Raspberry Pi",
-    "Servo Motors",
-    "Computer Vision"
-  ],
-
-  status: "completed",
-  featured: false,
-
-  links: [],
-},
   {
   id: "aura",
   slug: "aura-autonomous-perception",
-  projectNumber: "07",
+  projectNumber: "08",
   title: "AURA",
   subtitle: "Autonomous Robotic Perception & Navigation Platform",
   category: "robotics",

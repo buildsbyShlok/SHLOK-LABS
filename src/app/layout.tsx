@@ -2,37 +2,37 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Shlok Rajput — Robotics & Full Stack Engineer",
+  title: "Shlok Rajput — Robotics, Embedded Systems & Automation | Shlok Labs",
   description:
-    "Building intelligent systems that connect software with the physical world. Robotics, Embedded Systems, IoT, AI & Full Stack Software.",
+    "Engineering portfolio of Shlok Rajput, featuring autonomous robotics, embedded systems, industrial automation, computer vision and IoT projects.",
   keywords: [
     "Shlok Rajput",
     "Robotics Engineer",
     "Embedded Systems",
     "IoT",
-    "Full Stack Developer",
+    "Industrial Automation",
     "AI",
     "Computer Vision",
     "SLAM",
-    "ROS",
+    "ROS 2",
     "ESP32",
     "Raspberry Pi",
-    "React",
-    "Next.js",
+    "MATLAB",
+    "Siemens PLC",
   ],
   authors: [{ name: "Shlok Rajput" }],
   openGraph: {
-    title: "Shlok Rajput — Robotics & Full Stack Engineer",
+    title: "Shlok Rajput — Robotics, Embedded Systems & Automation | Shlok Labs",
     description:
-      "Building intelligent systems that connect software with the physical world.",
+      "Engineering portfolio of Shlok Rajput, featuring autonomous robotics, embedded systems, industrial automation, computer vision and IoT projects.",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shlok Rajput — Robotics & Full Stack Engineer",
+    title: "Shlok Rajput — Robotics, Embedded Systems & Automation | Shlok Labs",
     description:
-      "Building intelligent systems that connect software with the physical world.",
+      "Engineering portfolio of Shlok Rajput, featuring autonomous robotics, embedded systems, industrial automation, computer vision and IoT projects.",
   },
   robots: {
     index: true,

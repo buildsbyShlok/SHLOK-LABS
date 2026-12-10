@@ -6,8 +6,8 @@ import { fadeInUp } from '@/lib/animations';
 export function AboutSection() {
   const whatIBuild = [
     'Autonomous robotics & real-time perception systems',
-    'Embedded systems & microcontroller firmware (ESP32, STM32, Arduino)',
-    'Computer vision & edge AI / machine learning',
+    'Embedded systems & microcontroller firmware (ESP32, Arduino, Raspberry Pi)',
+    'Computer vision & hand tracking with OpenCV and MediaPipe',
     'IoT systems, telemetry & connected hardware',
     'Robotic control, sensor integration & intelligent automation',
   ];
@@ -37,7 +37,7 @@ export function AboutSection() {
           className="border border-[var(--border)] rounded-sm p-6 md:p-8 bg-[#0c0c0e]/80"
         >
           <p className="text-lg md:text-xl text-zinc-100 mb-6 leading-relaxed font-light">
-            I'm Shlok Rajput — an engineer focused on building intelligent physical systems across robotics, embedded electronics, AI, and IoT. I work at the intersection of hardware and software, turning sensors, microcontrollers, and algorithms into systems that can perceive, decide, and act.
+            I study Electrical and Electronics Engineering at JSS Academy of Technical Education, Noida. My work connects sensors and microcontrollers with the software that controls them. I use ROS 2 for navigation, OpenCV for perception, and PLC programming for industrial automation.
           </p>
 
           <div className="space-y-3">
@@ -56,7 +56,7 @@ export function AboutSection() {
 
           <div className="mt-8 pt-4 border-t border-[var(--border)] flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
             <p className="font-mono text-[11px] text-zinc-500">
-              India &middot; Robotics & Embedded Systems &middot; Open to Opportunities
+              Noida, India &middot; Robotics & Embedded Systems &middot; Open to Opportunities
             </p>
           </div>
         </motion.div>

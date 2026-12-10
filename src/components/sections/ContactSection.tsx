@@ -26,7 +26,7 @@ export function ContactSection() {
             LET&apos;S BUILD SOMETHING REAL.
           </h2>
           <p className="max-w-2xl text-sm md:text-base font-mono text-[var(--fg-muted)]">
-            Open to robotics engineering roles, embedded systems hardware projects, internships, collaborations, and intelligent software builds.
+            Open to engineering roles and technical collaborations in robotics, embedded systems and industrial automation.
           </p>
         </div>
 
@@ -66,7 +66,7 @@ export function ContactSection() {
           </a>
 
           <a
-            href="/resume.pdf"
+            href={profile.resume}
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-3 p-4 border border-[var(--border)] hover:border-[var(--border-hover)] transition-all transform hover:-translate-y-0.5 rounded-sm bg-[#0c0c0e]/80"
